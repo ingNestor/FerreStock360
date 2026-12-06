@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FerreStock.Pruebas/FerreStock.Pruebas.csproj" />
+  <Project Path="FerreStock/FerreStock.csproj" />
+</Solution>
